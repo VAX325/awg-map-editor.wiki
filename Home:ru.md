@@ -1,0 +1,1 @@
+Добро пожаловать на wiki по AWG Map Editor!
